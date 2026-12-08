@@ -1,0 +1,30 @@
+START
+
+INPUT initial board
+
+CALCULATE conflicts (cost)
+
+WHILE cost is not 0
+
+    Generate all possible neighboring boards
+
+    Calculate cost of each neighbor
+
+    Select the neighbor with minimum cost
+
+    IF minimum cost >= current cost
+        PRINT "Local Optimum Reached"
+        STOP
+    END IF
+
+    Update current board with best neighbor
+
+    Update current cost
+
+END WHILE
+
+PRINT "Goal Reached"
+PRINT solution board
+PRINT final cost = 0
+
+STOP
