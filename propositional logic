@@ -1,0 +1,40 @@
+START
+
+Define implication function (P → Q)
+
+Define Knowledge Base:
+    Sentence 1: Q → P
+    Sentence 2: P → NOT Q
+    Sentence 3: Q OR R
+
+Generate all possible combinations of P, Q and R
+
+SET entailment = TRUE
+
+FOR each combination of P, Q and R
+
+    Evaluate all Knowledge Base sentences
+
+    IF all sentences are TRUE
+        KB = TRUE
+    ELSE
+        KB = FALSE
+    END IF
+
+    Evaluate the query
+
+    Display P, Q, R, KB and Query
+
+    IF KB is TRUE AND Query is FALSE
+        SET entailment = FALSE
+    END IF
+
+END FOR
+
+IF entailment = TRUE
+    PRINT "KB entails Query"
+ELSE
+    PRINT "KB does not entail Query"
+END IF
+
+STOP
