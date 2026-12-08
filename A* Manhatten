@@ -1,0 +1,49 @@
+START
+
+Set GOAL STATE = (1,2,3,8,0,4,7,6,5)
+
+INPUT initial puzzle
+
+Check whether puzzle is solvable
+
+IF not solvable
+    PRINT "Unsolvable"
+
+ELSE
+
+    Create PRIORITY QUEUE
+    Insert initial state
+
+    WHILE queue is not empty
+
+        Remove state with lowest cost
+
+        IF state = GOAL STATE
+            PRINT solution
+            STOP
+        END IF
+
+        Find position of blank space (0)
+
+        Generate possible neighboring states
+
+        FOR each neighboring state
+
+            Calculate Manhattan Distance (h)
+
+            Calculate number of moves (g)
+
+            Calculate total cost
+            f = g + h
+
+            Insert new state into PRIORITY QUEUE
+
+        END FOR
+
+    END WHILE
+
+END IF
+
+PRINT solution steps
+
+STOP
