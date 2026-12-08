@@ -1,0 +1,50 @@
+START
+
+Set GOAL = (1,2,3,4,5,6,7,8,0)
+
+INPUT initial puzzle
+
+SET depth = 0
+
+REPEAT
+
+    Perform Depth Limited Search
+
+    IF GOAL is found
+        PRINT "Solution Found"
+        STOP
+    END IF
+
+    INCREASE depth by 1
+
+UNTIL solution is found
+
+STOP.
+
+
+FUNCTION Depth Limited Search(state, depth)
+
+    IF state = GOAL
+        RETURN SUCCESS
+    END IF
+
+    IF depth = 0
+        RETURN FAILURE
+    END IF
+
+    Find position of 0
+
+    Generate possible moves
+
+    FOR each new state
+        Perform Depth Limited Search
+        with depth - 1
+
+        IF solution found
+            RETURN SUCCESS
+        END IF
+    END FOR
+
+    RETURN FAILURE
+
+END FUNCTION
