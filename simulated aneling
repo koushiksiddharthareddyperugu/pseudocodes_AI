@@ -1,0 +1,36 @@
+START
+
+INPUT initial board with 8 queens
+
+SET initial temperature
+
+CALCULATE current cost
+(Cost = Number of queen conflicts)
+
+WHILE temperature > 0
+
+    IF cost = 0
+        PRINT "Solution Found"
+        STOP
+    END IF
+
+    Generate a random neighboring board
+
+    CALCULATE new cost
+
+    IF new cost < current cost
+        ACCEPT new board
+
+    ELSE
+        Calculate probability of accepting worse state
+
+        ACCEPT new board based on probability
+    END IF
+
+    UPDATE temperature (decrease temperature)
+
+END WHILE
+
+PRINT "Solution not found"
+
+STOP
