@@ -1,0 +1,34 @@
+START
+
+1. Create the game tree with MAX and MIN nodes.
+
+2. Set:
+      Alpha = -Infinity
+      Beta = +Infinity
+
+3. Start from the root node A.
+
+4. If the current node is a leaf:
+      Return its value.
+
+5. If the node is MAX:
+      a. Set value = -Infinity.
+      b. Visit each child.
+      c. value = maximum(value, child value).
+      d. Update Alpha = maximum(Alpha, value).
+      e. If Beta <= Alpha:
+            Prune the remaining children.
+      f. Return value.
+
+6. If the node is MIN:
+      a. Set value = +Infinity.
+      b. Visit each child.
+      c. value = minimum(value, child value).
+      d. Update Beta = minimum(Beta, value).
+      e. If Beta <= Alpha:
+            Prune the remaining children.
+      f. Return value.
+
+7. Display the best value at root A.
+
+STOP
